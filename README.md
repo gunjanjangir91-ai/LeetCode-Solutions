@@ -117,6 +117,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -125,4 +126,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
