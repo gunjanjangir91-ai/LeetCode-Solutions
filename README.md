@@ -122,11 +122,13 @@
 | [0543-diameter-of-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0463-island-perimeter](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -139,6 +141,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +155,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
