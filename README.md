@@ -64,6 +64,7 @@
 | [0008-string-to-integer-atoi](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0012-integer-to-roman](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0520-detect-capital](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
