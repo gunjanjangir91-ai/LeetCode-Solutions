@@ -14,6 +14,7 @@
 | [0463-island-perimeter](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0740-delete-and-earn](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1584-min-cost-to-connect-all-points](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1911-maximum-alternating-subsequence-sum/) | Medium |
@@ -50,6 +51,7 @@
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0050-powx-n/) | Medium |
 | [0509-fibonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
+| [0989-add-to-array-form-of-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
