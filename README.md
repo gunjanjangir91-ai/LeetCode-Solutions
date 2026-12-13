@@ -145,6 +145,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -153,6 +154,7 @@
 | [0617-merge-two-binary-trees](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,6 +171,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -187,6 +190,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
