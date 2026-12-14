@@ -8,6 +8,7 @@
 | [0045-jump-game-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
 | [0120-triangle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0120-triangle/) | Medium |
+| [0136-single-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0198-house-robber](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -219,4 +220,8 @@
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
