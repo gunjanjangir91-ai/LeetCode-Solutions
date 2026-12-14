@@ -70,6 +70,7 @@
 | [0008-string-to-integer-atoi](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0012-integer-to-roman](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0125-valid-palindrome](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0520-detect-capital](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -114,6 +115,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0125-valid-palindrome](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
