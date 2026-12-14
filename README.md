@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0045-jump-game-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
+| [0120-triangle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -27,6 +28,7 @@
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
+| [0120-triangle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
