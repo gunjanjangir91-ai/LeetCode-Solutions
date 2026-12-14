@@ -102,6 +102,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0141-linked-list-cycle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0740-delete-and-earn](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0997-find-the-town-judge](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0997-find-the-town-judge/) | Easy |
@@ -117,6 +118,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0125-valid-palindrome](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -224,4 +226,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
