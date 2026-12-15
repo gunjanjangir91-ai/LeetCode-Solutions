@@ -12,6 +12,7 @@
 | [0198-house-robber](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0376-wiggle-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0376-wiggle-subsequence/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0463-island-perimeter](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
@@ -35,6 +36,7 @@
 | [0198-house-robber](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0376-wiggle-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0376-wiggle-subsequence/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0509-fibonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
@@ -50,6 +52,7 @@
 | [0011-container-with-most-water](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0045-jump-game-ii](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
+| [0376-wiggle-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0376-wiggle-subsequence/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 ## Math
 | Problem Name | Difficulty |
