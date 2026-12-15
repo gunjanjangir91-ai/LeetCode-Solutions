@@ -92,6 +92,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0374-guess-number-higher-or-lower](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [1027-longest-arithmetic-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -250,4 +251,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 <!---LeetCode Topics End-->
