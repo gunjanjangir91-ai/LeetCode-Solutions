@@ -19,6 +19,7 @@
 | [0718-maximum-length-of-repeated-subarray](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0740-delete-and-earn](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0860-lemonade-change](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0860-lemonade-change/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [0997-find-the-town-judge](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
@@ -56,6 +57,7 @@
 | [0376-wiggle-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0376-wiggle-subsequence/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
+| [0860-lemonade-change](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0860-lemonade-change/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
