@@ -92,6 +92,7 @@
 | [0012-integer-to-roman](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0125-valid-palindrome](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0459-repeated-substring-pattern](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0520-detect-capital](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
 | [0763-partition-labels](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
@@ -243,6 +244,7 @@
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Hash Function
 | Problem Name | Difficulty |
@@ -278,4 +280,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0459-repeated-substring-pattern/) | Easy |
 <!---LeetCode Topics End-->
