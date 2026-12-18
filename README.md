@@ -64,6 +64,7 @@
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0605-can-place-flowers](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
+| [0763-partition-labels](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0860-lemonade-change](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0860-lemonade-change/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -91,6 +92,7 @@
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0125-valid-palindrome](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0520-detect-capital](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0520-detect-capital/) | Easy |
+| [0763-partition-labels](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
@@ -127,6 +129,7 @@
 | [0141-linked-list-cycle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0740-delete-and-earn](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0740-delete-and-earn/) | Medium |
+| [0763-partition-labels](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0997-find-the-town-judge](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
 | [1027-longest-arithmetic-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
@@ -145,6 +148,7 @@
 | [0141-linked-list-cycle](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0763-partition-labels](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
