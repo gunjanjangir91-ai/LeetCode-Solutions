@@ -19,6 +19,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
 | [0463-island-perimeter](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0506-relative-ranks](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0605-can-place-flowers](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
 | [0740-delete-and-earn](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0740-delete-and-earn/) | Medium |
@@ -123,6 +124,7 @@
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
+| [0506-relative-ranks](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -298,6 +300,7 @@
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0506-relative-ranks](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
