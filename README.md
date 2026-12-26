@@ -24,6 +24,7 @@
 | [0740-delete-and-earn](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0860-lemonade-change](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0860-lemonade-change/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [0997-find-the-town-judge](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
@@ -77,6 +78,7 @@
 | [0013-roman-to-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0050-powx-n/) | Medium |
 | [0509-fibonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Recursion
@@ -121,6 +123,7 @@
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0455-assign-cookies/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Hash Table
@@ -296,6 +299,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
 ## Design
 | Problem Name | Difficulty |
@@ -305,4 +309,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## K-D Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 <!---LeetCode Topics End-->
