@@ -28,6 +28,7 @@
 | [0997-find-the-town-judge](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
 | [1027-longest-arithmetic-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
+| [1046-last-stone-weight](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
 | [1584-min-cost-to-connect-all-points](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1911-maximum-alternating-subsequence-sum/) | Medium |
@@ -288,4 +289,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0459-repeated-substring-pattern](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1046-last-stone-weight](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
 <!---LeetCode Topics End-->
