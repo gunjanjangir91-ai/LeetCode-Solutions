@@ -35,6 +35,7 @@
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1911-maximum-alternating-subsequence-sum/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -127,6 +128,7 @@
 | [0506-relative-ranks](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -142,6 +144,7 @@
 | [0997-find-the-town-judge](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1002-find-common-characters/) | Easy |
 | [1027-longest-arithmetic-subsequence](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Sliding Window
@@ -304,6 +307,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/1046-last-stone-weight/) | Easy |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/gunjanjangir91-ai/LeetCode-Solutions/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
